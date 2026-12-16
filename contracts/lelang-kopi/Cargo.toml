@@ -1,0 +1,15 @@
+[package]
+name = "lelang-kopi"
+version = "0.1.0"
+edition = "2021"
+description = "Coffee-lot auction escrow for Temanggung coffee on Stellar (Soroban)"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+soroban-sdk = "30.0.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "30.0.0", features = ["testutils"] }
