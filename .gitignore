@@ -1,0 +1,5 @@
+.env
+toolchain/
+target/
+video-build/
+demo-video.mp4
